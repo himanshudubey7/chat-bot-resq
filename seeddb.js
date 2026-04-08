@@ -1,7 +1,7 @@
 const mongoose = require('mongoose');
 
 // 🔹 Replace with your MongoDB cluster URL
-const MONGO_URI = "mongodb+srv://arjund030_db_user:VK3LMjk9OXzQXPWx@cluster0.yt1trsy.mongodb.net/?appName=Cluster0";
+const MONGO_URI = "YOUR MONGO_URI"
 
 // 🔹 Define Schema (same as yours)
 const restaurantSchema = new mongoose.Schema({
